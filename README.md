@@ -10,7 +10,7 @@ Turn any audio into stunning visuals. Powered by the legendary Milkdrop engine (
 
 **[Download KaleidoVisuals v1.0](https://github.com/kaleido-app-macos/kaleido-app-macos.github.io/releases/latest/download/KaleidoVisuals-v1.0.dmg)** (77 MB)
 
-Free. No trial limit, no account needed.
+Free. No account needed.
 
 ## Installation
 
