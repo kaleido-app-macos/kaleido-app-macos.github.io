@@ -1,31 +1,29 @@
-# Kaleido Pro
+# KaleidoVisuals
 
 **Real-time music visualizer for macOS**
 
 Turn any audio into stunning visuals. Powered by the legendary Milkdrop engine (via projectM).
 
-![Kaleido Pro](screenshot.png)
+![KaleidoVisuals](screenshot.png)
 
 ## Download
 
-**[Download Kaleido Pro v1.1](https://github.com/kaleido-app-macos/kaleido-app-macos.github.io/releases/latest/download/KaleidoPro-v1.1.dmg)** (158 MB)
+**[Download KaleidoVisuals v1.0](https://github.com/kaleido-app-macos/kaleido-app-macos.github.io/releases/latest/download/KaleidoVisuals-v1.0.dmg)** (77 MB)
 
-24-hour free trial. No account needed.
-
-**[Buy License](https://kaleidopro.lemonsqueezy.com/checkout/buy/9a18a572-7e00-4038-9b99-46994d0fe7b8)** — One-time purchase. No subscription. Works on up to 5 Macs.
+Free. No trial limit, no account needed.
 
 ## Installation
 
 1. Download the DMG file
-2. Open it and drag **Kaleido Pro.app** to your Applications folder
-3. **First launch** — macOS blocks all downloaded apps on first launch. When you see the warning:
+2. Open it and drag **KaleidoVisuals.app** to your Applications folder
+3. **First launch** — macOS asks you to confirm the first time you open a downloaded app: click **Open**. If macOS blocks it instead:
    - Click **Done** on the warning dialog
    - Open **System Settings > Privacy & Security**
    - Scroll down to the **Security** section
-   - Find *"Kaleido Pro.app was blocked"* and click **Open Anyway**
+   - Find *"KaleidoVisuals.app was blocked"* and click **Open Anyway**
    - Enter your password when prompted
    - This is a one-time step. After this, the app opens normally.
-4. Launch and enjoy — 24-hour free trial, no account needed
+4. Launch and enjoy — free, no account needed
 
 ## Features
 
@@ -41,11 +39,11 @@ Turn any audio into stunning visuals. Powered by the legendary Milkdrop engine (
 ## System Requirements
 
 - macOS 14.2 (Sonoma) or later
-- Apple Silicon or Intel Mac with OpenGL support
+- Mac with Apple Silicon (M1 or later)
 
 ## Licensing
 
-Kaleido Pro is commercial software with a 24-hour free trial.
+KaleidoVisuals is free to use. See the [Terms and Conditions](https://kaleido-app-macos.github.io/terms.html).
 
 ### Third-Party Libraries
 
@@ -53,7 +51,7 @@ Kaleido Pro is commercial software with a 24-hour free trial.
 Copyright (c) 2003-2025 projectM Team
 Licensed under the [GNU Lesser General Public License v2.1 (LGPL-2.1)](https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html).
 
-Kaleido Pro links dynamically against projectM. The projectM source code is available at [github.com/projectM-visualizer/projectm](https://github.com/projectM-visualizer/projectm).
+KaleidoVisuals links dynamically against projectM. The projectM source code is available at [github.com/projectM-visualizer/projectm](https://github.com/projectM-visualizer/projectm).
 
 **Milkdrop Presets**
 The bundled presets are community-created Milkdrop presets distributed with projectM under their original licensing terms.
@@ -65,4 +63,4 @@ The bundled presets are community-created Milkdrop presets distributed with proj
 
 ---
 
-*Signed and notarized by Apple. Runs on any Mac without security warnings.*
+*Signed and notarized by Apple.*
