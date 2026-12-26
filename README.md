@@ -4,7 +4,9 @@
 
 Turn any audio into stunning visuals. Powered by the legendary Milkdrop engine (via projectM).
 
-![KaleidoVisuals](screenshot.png)
+[![Watch the KaleidoVisuals video](kaleidovisuals-video-poster.jpg)](https://kaleido-app-macos.github.io/#video)
+
+**[Watch the video](https://kaleido-app-macos.github.io/#video)** (52 seconds, with sound)
 
 ## Download
 
